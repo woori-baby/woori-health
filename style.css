@@ -174,7 +174,7 @@ section { padding: 12px 0; }
   letter-spacing: -0.035em; font-weight: 800;
 }
 .post-meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-size: 13.5px; color: var(--muted); }
-.post-meta .dot { color: var(--line); }
+.post-meta .dot { color: #c4c0b8; }
 
 .post-lead {
   font-size: 19px; line-height: 1.8; color: var(--ink-soft); margin: 22px 0 30px;
