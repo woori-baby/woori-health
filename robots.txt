@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://woori-baby.github.io/woori-health/sitemap.xml

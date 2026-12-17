@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="우리 가족 건강 노트">
+  <rect width="64" height="64" rx="14" fill="#ffffff"/>
+  <path d="M32 12c9 0 16 7 16 16 0 12-10 18-16 24-6-6-16-12-16-24 0-9 7-16 16-16z" fill="#2f6b52"/>
+  <path d="M32 22v18M32 30c-4-1-7-3-8-7M32 36c4-1 7-3 8-7" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+</svg>
